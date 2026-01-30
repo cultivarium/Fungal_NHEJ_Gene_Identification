@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Fungal NHEJ Gene Database</title>
+    <script>
+        // GitHub Pages SPA redirect
+        // Redirects 404s to index.html with preserved path
+        const path = window.location.pathname;
+        const search = window.location.search;
+        const hash = window.location.hash;
+
+        // Redirect to root with the path as a search parameter
+        // index.html will handle restoring the proper URL
+        if (path !== '/' && path !== '/index.html') {
+            const newUrl = '/?redirect=' + encodeURIComponent(path + search + hash);
+            window.location.replace(newUrl);
+        }
+    </script>
+</head>
+
+<body>
+    <p>Redirecting...</p>
+</body>
+
+</html>
